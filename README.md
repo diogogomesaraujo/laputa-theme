@@ -1,7 +1,11 @@
-Everforest Blurred for Zed
+Laputa for Zed
 ---
-Modifications over [Everforest Zed](https://github.com/ThomasAlban/everforest-zed) theme to improve contrast and add blurred backgrounds.
+A calm, Studio Ghibli–inspired forest theme: moss, sage and warm parchment tones over a deep, blurred green-charcoal background.
 
-<img src="https://drive.google.com/thumbnail?id=1iVxLGRRmB_TQOrVfcarv2FozHZMJBibL&sz=h400" height="400">
+Laputa keeps the [Everforest](https://github.com/sainnhe/everforest) palette at its core, softening and desaturating it for a quieter, more zen feel.
 
-[Image](https://drive.google.com/file/d/1iVxLGRRmB_TQOrVfcarv2FozHZMJBibL)
+### Credits
+- [Everforest](https://github.com/sainnhe/everforest) by Sainnhe
+- [Everforest Zed](https://github.com/ThomasAlban/everforest-zed) by Thomas Alban
+- [Everforest Blurred](https://github.com/illescasDaniel/everforest-blurred-zed) by Daniel Illescas Romero
+- Tonal approach inspired by the Calcifer theme by Rodrigo Araujo

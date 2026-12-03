@@ -1,7 +1,7 @@
-id = "everforest-blurred"
-name = "Everforest Blurred"
+id = "laputa"
+name = "Laputa"
 version = "0.1.0"
 schema_version = 1
-authors = ["Sainnhe", "Thomas Alban", "Daniel Illescas Romero"]
-description = "Everforest Dark Medium with blurred backgrounds and high contrast."
-repository = "https://github.com/illescasDaniel/everforest-blurred-zed"
+authors = ["Diogo Araujo"]
+description = "A calm, Studio Ghibli–inspired green forest theme. Based on Everforest."
+repository = "https://github.com/diogogomesaraujo/laputa"
