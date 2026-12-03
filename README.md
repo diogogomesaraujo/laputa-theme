@@ -1,11 +1,18 @@
-Laputa for Zed
----
-A calm, Studio Ghibli–inspired forest theme: moss, sage and warm parchment tones over a deep, blurred green-charcoal background.
+<div align="center">
+    <img src="./assets/totoro.png" alt="" width="100">
+    <h3>Laputa for Zed</h3>
+</div>
 
-Laputa keeps the [Everforest](https://github.com/sainnhe/everforest) palette at its core, softening and desaturating it for a quieter, more zen feel.
+---
+
+<img src="./assets/demo.png" alt="">
+
+Laputa is a different take on the Everforest theme with a Studio Ghibli-like feel to it.
+
+
 
 ### Credits
 - [Everforest](https://github.com/sainnhe/everforest) by Sainnhe
 - [Everforest Zed](https://github.com/ThomasAlban/everforest-zed) by Thomas Alban
 - [Everforest Blurred](https://github.com/illescasDaniel/everforest-blurred-zed) by Daniel Illescas Romero
-- Tonal approach inspired by the Calcifer theme by Rodrigo Araujo
+- Tonal approach inspired by the [Calcifer](https://github.com/rodrigoaraujo9/calcifer) theme by Rodrigo Araujo
