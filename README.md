@@ -9,8 +9,6 @@
 
 Laputa is a different take on the Everforest theme with a Studio Ghibli-like feel to it.
 
-
-
 ### Credits
 - [Everforest](https://github.com/sainnhe/everforest) by Sainnhe
 - [Everforest Zed](https://github.com/ThomasAlban/everforest-zed) by Thomas Alban
