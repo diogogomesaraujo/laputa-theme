@@ -1,7 +1,7 @@
 <div align="center">
     <img src="./assets/robot.png" alt="" width="100">
     <h3>Laputa Theme</h3>
-    <p>Studio Ghibli-like theme for Zed, Ghostty and Rex</p>
+    <p>Studio Ghibli-like theme for Zed, Ghostty, VS Code and Rex</p>
 </div>
 
 ---
@@ -40,6 +40,19 @@ git clone https://github.com/diogogomesaraujo/laputa.git
    ```
 
 3. Reload the config or restart Ghostty.
+
+### VS Code
+
+1. From inside the cloned `laputa` folder, package and install the extension:
+
+   ```sh
+   cd vscode
+   npx @vscode/vsce package -o laputa.vsix
+   code --install-extension laputa.vsix
+   ```
+
+2. Reload VS Code (`Developer: Reload Window`).
+3. Open the command palette, run `Preferences: Color Theme` and pick **Laputa**.
 
 ## Credits
 - [Everforest](https://github.com/sainnhe/everforest) by Sainnhe
