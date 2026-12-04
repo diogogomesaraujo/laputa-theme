@@ -1,6 +1,6 @@
 <div align="center">
     <img src="./assets/robot.png" alt="" width="100">
-    <h3>Laputa Theme</h3>
+    <h3>Laputa</h3>
     <p>Studio Ghibli-like theme for Zed, Ghostty, VS Code and Rex</p>
 </div>
 
@@ -8,7 +8,7 @@
 
 <img src="./assets/demo.png" alt="">
 
-Laputa is a different take on the Everforest theme with a Studio Ghibli-like feel to it.
+A different take on the Everforest theme with a Studio Ghibli-like feel to it.
 
 ## How to install
 
