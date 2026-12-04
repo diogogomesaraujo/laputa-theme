@@ -3,5 +3,5 @@ name = "Laputa"
 version = "0.1.0"
 schema_version = 1
 authors = ["Diogo Araujo"]
-description = "A calm, Studio Ghibli–inspired green forest theme. Based on Everforest."
+description = "Laputa is a different take on the Everforest theme with a Studio Ghibli-like feel to it."
 repository = "https://github.com/diogogomesaraujo/laputa"

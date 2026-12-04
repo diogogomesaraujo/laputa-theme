@@ -1,0 +1,28 @@
+# Laputa
+# A different take on the Everforest theme with a Studio Ghibli-like feel to it.
+
+background = #171c19
+foreground = #d9dbca
+
+cursor-color = #ccd1bf
+cursor-text = #171c19
+
+selection-background = #333f45
+selection-foreground = #d9dbca
+
+palette = 0=#171c19
+palette = 1=#c78f87
+palette = 2=#a3b68a
+palette = 3=#d1ba8b
+palette = 4=#92b0a9
+palette = 5=#bd9eaa
+palette = 6=#97b79e
+palette = 7=#ccd1bf
+palette = 8=#4e585f
+palette = 9=#dc9e92
+palette = 10=#b7c59a
+palette = 11=#ddc89a
+palette = 12=#a7c1ba
+palette = 13=#cdacb6
+palette = 14=#aac6ae
+palette = 15=#d9dbca

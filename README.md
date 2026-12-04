@@ -1,6 +1,6 @@
 <div align="center">
     <img src="./assets/totoro.png" alt="" width="100">
-    <h3>Laputa for Zed</h3>
+    <h3>Laputa Theme</h3>
 </div>
 
 ---
