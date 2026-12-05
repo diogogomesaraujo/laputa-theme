@@ -1,0 +1,203 @@
+/*
+ * Laputa
+ * A different take on the Everforest theme with a Studio Ghibli-like feel to it.
+ * Dark theme: set Settings → Appearance → Base color scheme to "Dark".
+ */
+
+.theme-dark {
+	/* ---- Palette ---- */
+	--laputa-bg: #171c19;
+	--laputa-bg-dim: #131714;
+	--laputa-bg-1: #191e1b;
+	--laputa-bg-2: #1b211e;
+	--laputa-bg-3: #1f2622;
+	--laputa-bg-4: #262e2a;
+	--laputa-bg-5: #2d3633;
+	--laputa-border: #28312d;
+	--laputa-selection: #333f45;
+
+	--laputa-fg: #d9dbca;
+	--laputa-fg-soft: #c7c8b8;
+	--laputa-fg-muted: #a7ac9b;
+	--laputa-fg-faint: #828a7e;
+	--laputa-fg-disabled: #6f766a;
+	--laputa-comment: #7d8779;
+
+	--laputa-red: #c78f87;
+	--laputa-green: #a3b68a;
+	--laputa-yellow: #d1ba8b;
+	--laputa-blue: #92b0a9;
+	--laputa-purple: #bd9eaa;
+	--laputa-aqua: #97b79e;
+	--laputa-orange: #bf8e80;
+
+	--laputa-accent: #9ab084;
+	--laputa-accent-dim: #7e9671;
+	--laputa-accent-bright: #b7c59a;
+
+	/* ---- Obsidian base ---- */
+	--accent-h: 90;
+	--accent-s: 22%;
+	--accent-l: 60%;
+
+	--color-base-00: var(--laputa-bg-dim);
+	--color-base-05: var(--laputa-bg);
+	--color-base-10: var(--laputa-bg-1);
+	--color-base-20: var(--laputa-bg-2);
+	--color-base-25: var(--laputa-bg-3);
+	--color-base-30: var(--laputa-border);
+	--color-base-35: var(--laputa-bg-5);
+	--color-base-40: #374147;
+	--color-base-50: var(--laputa-fg-disabled);
+	--color-base-60: var(--laputa-fg-faint);
+	--color-base-70: var(--laputa-fg-muted);
+	--color-base-100: var(--laputa-fg);
+
+	--color-red: var(--laputa-red);
+	--color-red-rgb: 199, 143, 135;
+	--color-orange: var(--laputa-orange);
+	--color-orange-rgb: 191, 142, 128;
+	--color-yellow: var(--laputa-yellow);
+	--color-yellow-rgb: 209, 186, 139;
+	--color-green: var(--laputa-green);
+	--color-green-rgb: 163, 182, 138;
+	--color-cyan: var(--laputa-aqua);
+	--color-cyan-rgb: 151, 183, 158;
+	--color-blue: var(--laputa-blue);
+	--color-blue-rgb: 146, 176, 169;
+	--color-purple: var(--laputa-purple);
+	--color-purple-rgb: 189, 158, 170;
+	--color-pink: #cdacb6;
+	--color-pink-rgb: 205, 172, 182;
+
+	--color-accent: var(--laputa-accent);
+	--color-accent-1: var(--laputa-accent-bright);
+	--color-accent-2: var(--laputa-accent-bright);
+
+	/* ---- Surfaces ---- */
+	--background-primary: var(--laputa-bg);
+	--background-primary-alt: var(--laputa-bg-2);
+	--background-secondary: var(--laputa-bg-1);
+	--background-secondary-alt: var(--laputa-bg-2);
+	--background-modifier-border: var(--laputa-border);
+	--background-modifier-border-hover: var(--laputa-bg-5);
+	--background-modifier-border-focus: var(--laputa-accent-dim);
+	--background-modifier-hover: var(--laputa-bg-4);
+	--background-modifier-active-hover: var(--laputa-bg-5);
+	--background-modifier-form-field: var(--laputa-bg-3);
+	--background-modifier-error: #231c1a;
+	--background-modifier-success: #1b221a;
+	--background-modifier-message: var(--laputa-bg-3);
+
+	--titlebar-background: var(--laputa-bg-1);
+	--titlebar-background-focused: var(--laputa-bg-1);
+	--tab-container-background: var(--laputa-bg-1);
+	--ribbon-background: var(--laputa-bg-1);
+	--status-bar-background: var(--laputa-bg-1);
+	--status-bar-border-color: var(--laputa-border);
+	--divider-color: var(--laputa-border);
+	--modal-background: var(--laputa-bg-2);
+	--modal-border-color: var(--laputa-border);
+	--prompt-border-color: var(--laputa-border);
+
+	/* ---- Text ---- */
+	--text-normal: var(--laputa-fg);
+	--text-muted: var(--laputa-fg-muted);
+	--text-faint: var(--laputa-fg-faint);
+	--text-accent: var(--laputa-accent);
+	--text-accent-hover: var(--laputa-accent-bright);
+	--text-on-accent: var(--laputa-bg);
+	--text-error: var(--laputa-red);
+	--text-warning: var(--laputa-yellow);
+	--text-success: var(--laputa-green);
+	--text-selection: rgba(154, 176, 132, 0.25);
+	--text-highlight-bg: rgba(209, 186, 139, 0.22);
+	--text-highlight-bg-active: rgba(209, 186, 139, 0.4);
+
+	--interactive-normal: var(--laputa-bg-3);
+	--interactive-hover: var(--laputa-bg-4);
+	--interactive-accent: var(--laputa-accent-dim);
+	--interactive-accent-hover: var(--laputa-accent);
+
+	--caret-color: #ccd1bf;
+	--icon-color: var(--laputa-fg-muted);
+	--icon-color-hover: var(--laputa-fg);
+	--icon-color-active: var(--laputa-accent);
+	--icon-color-focused: var(--laputa-fg);
+	--nav-item-color-active: var(--laputa-fg);
+	--nav-item-background-active: var(--laputa-bg-4);
+
+	/* ---- Markdown ---- */
+	--h1-color: var(--laputa-fg);
+	--h2-color: var(--laputa-accent);
+	--h3-color: var(--laputa-yellow);
+	--h4-color: var(--laputa-blue);
+	--h5-color: var(--laputa-purple);
+	--h6-color: var(--laputa-aqua);
+
+	--bold-color: var(--laputa-fg);
+	--italic-color: var(--laputa-fg-soft);
+	--link-color: var(--laputa-blue);
+	--link-color-hover: var(--laputa-accent-bright);
+	--link-external-color: var(--laputa-aqua);
+	--link-external-color-hover: var(--laputa-accent-bright);
+	--link-unresolved-color: var(--laputa-fg-faint);
+	--tag-color: var(--laputa-accent);
+	--tag-color-hover: var(--laputa-accent-bright);
+	--tag-background: rgba(154, 176, 132, 0.12);
+	--tag-background-hover: rgba(154, 176, 132, 0.2);
+	--blockquote-border-color: var(--laputa-accent-dim);
+	--hr-color: var(--laputa-border);
+	--list-marker-color: var(--laputa-fg-muted);
+	--checkbox-color: var(--laputa-accent-dim);
+	--checkbox-color-hover: var(--laputa-accent);
+	--checkbox-border-color: var(--laputa-fg-faint);
+	--checklist-done-color: var(--laputa-fg-faint);
+	--table-border-color: var(--laputa-border);
+	--table-header-background: var(--laputa-bg-2);
+	--table-row-alt-background: var(--laputa-bg-1);
+
+	/* ---- Code ---- */
+	--code-background: var(--laputa-bg-2);
+	--code-normal: var(--laputa-fg);
+	--code-comment: var(--laputa-comment);
+	--code-function: #a8b78e;
+	--code-important: var(--laputa-orange);
+	--code-keyword: var(--laputa-orange);
+	--code-operator: var(--laputa-fg-muted);
+	--code-property: var(--laputa-fg-soft);
+	--code-punctuation: #959a8c;
+	--code-string: #9db1a0;
+	--code-tag: var(--laputa-orange);
+	--code-value: #8fa8a2;
+
+	/* ---- Graph ---- */
+	--graph-line: var(--laputa-border);
+	--graph-node: var(--laputa-fg-muted);
+	--graph-node-unresolved: var(--laputa-fg-disabled);
+	--graph-node-focused: var(--laputa-accent-bright);
+	--graph-node-tag: var(--laputa-yellow);
+	--graph-node-attachment: var(--laputa-blue);
+
+	/* ---- Scrollbars ---- */
+	--scrollbar-bg: transparent;
+	--scrollbar-thumb-bg: rgba(130, 138, 126, 0.27);
+	--scrollbar-active-thumb-bg: rgba(130, 138, 126, 0.56);
+}
+
+/* Code comments in italics, like the editor ports */
+.theme-dark .cm-comment,
+.theme-dark .token.comment {
+	font-style: italic;
+}
+
+/* Inline code */
+.theme-dark .cm-inline-code,
+.theme-dark .markdown-rendered :not(pre) > code {
+	color: #9db1a0;
+}
+
+/* Active line in the editor */
+.theme-dark .cm-active.cm-line {
+	background-color: #1e2522;
+}
