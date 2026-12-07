@@ -1,0 +1,145 @@
+/*
+ * Laputa: syntax colors for code blocks in the built-in Markdown preview.
+ *
+ * The preview highlights code with highlight.js and its own fixed palette,
+ * so the theme's tokenColors never reach it. These rules map the theme's
+ * palette onto the highlight.js classes. They are scoped to the Laputa theme
+ * through the attributes VS Code sets on the webview <body>, so other themes
+ * are left untouched.
+ */
+
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) {
+	--laputa-fg: #d9dbca;
+	--laputa-comment: #7d8779;
+	--laputa-doc: #8a9485;
+	--laputa-keyword: #bf8e80;
+	--laputa-operator: #a7ac9b;
+	--laputa-function: #a8b78e;
+	--laputa-type: #c5af87;
+	--laputa-builtin: #b8a37e;
+	--laputa-property: #c7c8b8;
+	--laputa-param: #d0c9b0;
+	--laputa-constant: #8fa8a2;
+	--laputa-string: #9db1a0;
+	--laputa-punct: #959a8c;
+	--laputa-inserted: #a3b68a;
+	--laputa-deleted: #c78f87;
+	--laputa-changed: #d1ba8b;
+	--laputa-diff-header: #92b0a9;
+}
+
+/* Base */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-subst,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-variable,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-template-variable {
+	color: var(--laputa-fg);
+}
+
+/* Comments */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-comment {
+	color: var(--laputa-comment);
+	font-style: italic;
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-quote,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-doctag {
+	color: var(--laputa-doc);
+	font-style: italic;
+}
+
+/* Keywords, tags, preprocessor */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-keyword,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-selector-tag,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-tag,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-name,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-meta,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-meta .hljs-keyword,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-variable.language_ {
+	color: var(--laputa-keyword);
+}
+
+/* Operators, punctuation, attributes */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-operator {
+	color: var(--laputa-operator);
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-punctuation {
+	color: var(--laputa-punct);
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-attr,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-attribute,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-selector-attr,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-selector-pseudo,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-symbol {
+	color: var(--laputa-operator);
+}
+
+/* Functions */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-title.function_,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-title.function_.invoke__,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-section {
+	color: var(--laputa-function);
+}
+
+/* Types and classes */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-title,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-title.class_,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-title.class_.inherited__,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-type,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-selector-class,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-selector-id {
+	color: var(--laputa-type);
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-built_in {
+	color: var(--laputa-builtin);
+}
+
+/* Properties and parameters */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-property {
+	color: var(--laputa-property);
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-params {
+	color: var(--laputa-param);
+}
+
+/* Constants, numbers, literals, regex */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-number,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-literal,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-variable.constant_,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-regexp,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-link,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-char.escape_ {
+	color: var(--laputa-constant);
+}
+
+/* Strings */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-string,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-meta .hljs-string,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-template-tag,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-code {
+	color: var(--laputa-string);
+}
+
+/* Markup inside code (e.g. markdown blocks) */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-bullet {
+	color: var(--laputa-operator);
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-emphasis {
+	font-style: italic;
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-strong {
+	font-weight: bold;
+}
+
+/* Diffs */
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-addition {
+	color: var(--laputa-inserted);
+	background-color: transparent;
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-deletion {
+	color: var(--laputa-deleted);
+	background-color: transparent;
+}
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-meta.hljs-diff,
+:is(body[data-vscode-theme-name="Laputa"], body[data-vscode-theme-id="Laputa"]) .hljs-comment.hljs-diff {
+	color: var(--laputa-diff-header);
+}
